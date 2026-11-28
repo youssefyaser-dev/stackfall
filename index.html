@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stackfall</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Spectral:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>STACK<i>fall</i></h1><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main><div class="side"><div class="box"><h2>Hold</h2><canvas id="hold" width="100" height="70"></canvas></div><div class="box"><h2>Score</h2><div id="score" class="big">0</div><h2>Lines</h2><div id="lines" class="big">0</div><h2>Level</h2><div id="level" class="big">1</div></div></div>
+<canvas id="board" width="300" height="600"></canvas>
+<div class="side"><div class="box"><h2>Next</h2><canvas id="next" width="100" height="70"></canvas></div><div class="box keys"><h2>Keys</h2>← → move<br>↑ rotate<br>↓ soft drop<br>space drop<br>C hold<br>P pause<br><button id="restart">New game</button></div></div></main>
+<script type="module" src="app.js"></script></body></html>

@@ -1,0 +1,1 @@
+{ "name": "stackfall", "version": "1.0.0", "description": "Falling blocks with a seeded 7-bag, wall kicks, ghost piece, hold and level speed.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8810" }, "license": "MIT" }
